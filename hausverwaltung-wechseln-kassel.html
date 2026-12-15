@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Tür &amp; Angel</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<link rel="stylesheet" href="stil.css" />
+<style>
+body { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; background: var(--blau); color: #fff; }
+main { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 3rem var(--rand); }
+main > img { width: clamp(220px, 30vw, 340px); height: auto; margin-bottom: 3rem; }
+h1 { font-size: clamp(2.2rem, 5vw, 4rem); }
+main p { margin-top: 1.2rem; max-width: 32em; }
+form { margin-top: 2.2rem; display: flex; flex-wrap: wrap; gap: 1rem; align-items: end; }
+label { display: block; width: 100%; }
+input { font: inherit; font-size: 1.25rem; color: #fff; background: transparent; border: 0; border-bottom: 2px solid #ff9a78; border-radius: 0; padding: .6rem .2rem; width: min(100%, 22rem); }
+#meldung { min-height: 1.6em; }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; }
+</style>
+</head>
+<body>
+<main>
+  <img src="logo-weiss.svg" alt="Tür &amp; Angel" width="340" height="49" />
+  <h1>Noch ist die Tür zu.</h1>
+  <p>Unsere Website ist in Arbeit. Mit dem Passwort können Sie schon hineinsehen.</p>
+  <form id="tor">
+    <label for="passwort">Passwort</label>
+    <input id="passwort" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" required />
+    <button class="knopf" type="submit">Öffnen</button>
+  </form>
+  <p id="meldung" role="status"></p>
+</main>
+<footer>
+  <p>Tür &amp; Angel ist eine Marke der Klare Kante Hausverwaltung GmbH, Frankfurt am Main.</p>
+  <p><a href="impressum.html">Impressum</a> &nbsp; <a href="datenschutz.html">Datenschutz</a></p>
+</footer>
+<script src="tor.js"></script>
+</body>
+</html>
